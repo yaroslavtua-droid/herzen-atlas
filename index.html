@@ -482,7 +482,7 @@ html{scroll-behavior:smooth}
               <a class="tile" href="#sob" style="text-decoration:none;color:inherit"><span class="nt"><i class="dot part"></i>Сигналы от СОБов</span><span class="ns">письма площадок → сверка с CRM и по фото → очередь и посты коллегам</span></a>
               <div class="tile"><span class="nt"><i class="dot ok"></i>Разбор аналитиком</span><span class="ns">карточки по одной в служебную личку</span></div>
               <div class="tile"><span class="nt"><i class="dot part"></i>Сигналы с рынка</span><span class="ns">снимок объявлений ЦИАН из HerzenCRM</span></div>
-              <div class="tile"><span class="nt"><i class="dot ok"></i>Мост исследований</span><span class="ns">ответы инженеру: поиск, Deep Research; база знаний с хранителем</span></div>
+              <div class="tile"><span class="nt"><i class="dot ok"></i>Мост исследований</span><span class="ns">ответы инженеру: поиск, Deep Research; каждый отчёт сам уходит в базу знаний</span></div>
             </div></div>
           <div class="lyr"><div class="lh"><b>Платформа</b><span>что держит их запущенными</span></div>
             <div class="tiles">
@@ -504,13 +504,13 @@ html{scroll-behavior:smooth}
           <div class="lyr"><div class="lh"><b>ИИ-сотрудники</b><span>агенты OpenClaw</span></div>
             <div class="tiles">
               <a class="tile ai" href="#anastasia" style="text-decoration:none;color:inherit"><span class="nt"><i class="dot ok"></i>Анастасия</span><span class="ns">ИИ-помощник: переписка, поручения, WEEEK; с 25.11 здесь</span></a>
-              <a class="tile" href="#agents" style="text-decoration:none;color:inherit"><span class="nt"><i class="dot ok"></i>Инженер песочницы</span><span class="ns">развивает проект сам на своём узле; будильник не будит, если работы нет</span></a>
-              <div class="tile"><span class="nt"><i class="dot part"></i>Пилот Hermes Agent</span><span class="ns">с 02.12: шлюз в отдельной учётке, бот инженера переключат на него</span></div>
+              <a class="tile" href="#agents" style="text-decoration:none;color:inherit"><span class="nt"><i class="dot ok"></i>Инженер песочницы</span><span class="ns">с 02.12 в Hermes Agent; команды под своей учёткой; сейчас на паузе</span></a>
+              <div class="tile"><span class="nt"><i class="dot part"></i>Пилот Hermes Agent</span><span class="ns">с 02.12 16:24 шлюз инженера: своя учётка с токеном и входом, откат одной командой</span></div>
               <div class="tile"><span class="nt"><i class="dot pause"></i>Цены на билеты</span><span class="ns">погашены 02.12; страница для друзей и архив</span></div>
             </div></div>
           <div class="lyr"><div class="lh"><b>Платформа</b><span>что держит их запущенными</span></div>
             <div class="tiles">
-              <div class="tile"><span class="nt"><i class="dot ok"></i>OpenClaw</span><span class="ns">шлюз агентов: память, каналы, расписание</span></div>
+              <div class="tile"><span class="nt"><i class="dot ok"></i>OpenClaw</span><span class="ns">шлюз Анастасии: память, каналы, расписание</span></div>
               <div class="tile"><span class="nt"><i class="dot ok"></i>systemd</span><span class="ns">шлюз, узел инженера и таймеры поднимаются сами</span></div>
               <div class="tile"><span class="nt"><i class="dot ok"></i>Сторож границы</span><span class="ns">раз в 5 минут проверяет права инженера</span></div>
               <div class="tile"><span class="nt"><i class="dot ok"></i>Расшифровка голосовых</span><span class="ns">локально, без платного API</span></div>
@@ -605,7 +605,7 @@ html{scroll-behavior:smooth}
     <a class="comp" href="#agents">
       <span class="kind">Платформа и агент</span>
       <h3>Среда агентов OpenClaw</h3>
-      <p>Держит ИИ-сотрудников запущенными. С 25 ноября на Linux ai-srv: Анастасия-агент и Инженер песочницы.</p>
+      <p>Держит ИИ-сотрудников запущенными. С 25 ноября на Linux ai-srv. Анастасия работает в OpenClaw, инженер песочницы со 2 декабря — в Hermes Agent (пилот).</p>
       <div class="caps"><span class="st ok">Шлюз на ai-srv</span><span class="st ok">Инженер</span><span class="st ok">Telegram-боты</span><span class="st ok">Мост пилота</span><span class="st part">Пилот Hermes</span></div>
     </a>
   </div>
@@ -720,7 +720,7 @@ html{scroll-behavior:smooth}
   </div>
   <div class="kv"><span>OpenClaw <b>2026.11.3</b></span><span>Машина <b>Linux ai-srv, systemd</b></span><span>Обновления <b>вручную, версия закреплена</b></span><span>Ответ Анастасии <b>13–28 с</b></span><span>Ответ инженера <b>32–75 с</b></span><span>Перезапуск <b>3 с</b></span></div>
   <figure class="dg" data-flow="oc">
-    <figcaption><span class="cap">Устройство среды агентов<small>С 25.11 на Linux ai-srv; шлюз принимает только локальные подключения</small></span><span class="tools"></span></figcaption>
+    <figcaption><span class="cap">Устройство среды агентов<small>Linux ai-srv: Анастасия — в OpenClaw, инженер — в Hermes Agent (пилот с 02.12); шлюзы принимают только локальные подключения</small></span><span class="tools"></span></figcaption>
     <div class="viewport"><div class="sizer"><div class="canvas"><div class="flow"></div></div></div></div>
   </figure>
   <div class="panel">
@@ -734,7 +734,7 @@ html{scroll-behavior:smooth}
         <tr><td>Настройки шлюза</td><td><span class="yes">закрыты</span></td><td><span class="yes">закрыты</span></td></tr>
         <tr><td>Кто может писать агенту</td><td><span class="yes">одобренные люди</span></td><td><span class="yes">одобренные люди</span></td></tr>
         <tr><td>Цены и сроки без согласования</td><td><span class="warn">запрещены правилами, проверено</span></td><td>—</td></tr>
-        <tr><td>Самостоятельный режим</td><td>—</td><td><span class="yes">с 20.11 работает сам на своём узле на ai-srv; сторож границы раз в 5 минут проверяет права; каждая побудка — новая короткая сессия</span></td></tr>
+        <tr><td>Самостоятельный режим</td><td>—</td><td><span class="yes">с 02.12 в Hermes: токены в учётке шлюза, команды под своей учёткой по SSH; сторож при нарушении останавливает Hermes; сейчас на паузе</span></td></tr>
       </tbody>
     </table></div>
   </div>
@@ -1122,17 +1122,18 @@ const DG = {
   ["rd",3,4,"Ручной разбор","Ярослав или чат процесса","part","end"]],
   edges:[["s","a"],["s","b"],["s","c"],["s","d"],["a","ra"],["b","rb"],["c","rc"],["d","rd"]]},
  oc:{cols:4, nodes:[
-  ["tgb",1,1,"Telegram-боты агентов","бот Анастасии и бот инженера","ok"],
+  ["tgb",1,1,"Бот Анастасии","одобренные люди","ok"],
   ["pb",1,2,"Мост пилота","с Windows: ключ с одной командой","ok"],
   ["cx",1,3,"Модель через Codex","вход по подписке ChatGPT","ok","db"],
-  ["gw",2,1,"Шлюз OpenClaw · ai-srv","служба systemd; только локальные подключения","ok","box",3],
+  ["tge",1,4,"Бот инженера","с 02.12 — в Hermes","ok"],
+  ["gw",2,1,"Шлюз OpenClaw","учётка anastasia; только локальные подключения","ok","box",3],
+  ["hg",2,4,"Шлюз Hermes Agent","пилот с 02.12; учётка hermes-gw: токен бота и вход","part","box",2],
   ["a",3,1,"Агент «Анастасия»","без командной строки, только своя папка","ok","ai"],
-  ["s",3,3,"Инженер песочницы","работает сам на своём узле; будят, только если есть работа","ok"],
-  ["hg",2,4,"Пилот Hermes Agent","с 02.12: учётка hermes-gw, бот инженера переключат","part"],
+  ["g",3,3,"Сторож границы","раз в 5 минут; нарушение — останавливает Hermes","ok"],
+  ["s",3,4,"Инженер песочницы","учётка engineer, команды по SSH на самой машине; на паузе","part"],
   ["wa",4,1,"Папка Анастасии и WEEEK","правила, характер, память, реестр дел","ok","db"],
-  ["g",3,2,"Сторож границы","раз в 5 минут, сам возвращает права","ok"],
-  ["ws",4,3,"Общая папка проекта","очередь задач; вопросы — мостом исследований на Windows","ok","db"]],
-  edges:[["tgb","gw"],["pb","gw"],["cx","gw"],["gw","a"],["gw","s"],["a","wa"],["s","ws"],["g","s"],["hg","s","",1]]}
+  ["ws",4,4,"Общая папка проекта","вопросы — мостом исследований; отчёты — в базу знаний","ok","db"]],
+  edges:[["tgb","gw"],["pb","gw"],["cx","gw"],["cx","hg"],["tge","hg"],["gw","a"],["hg","s","SSH"],["a","wa"],["s","ws"],["g","s"]]}
 };
 
 function buildFlow(fig){
@@ -1373,9 +1374,9 @@ const INFO = {
  "dmwatch":{t:"Дежурство по личке",k:"Дежурство",st:"ok",sys:"ana",what:"Дежурный Claude на сервере читает новое в личке Анастасии и отвечает за неё по правилам Ярослава.",proc:["Задача на сервере раз в 5 минут, с 24.11; до этого — цикл в чате на Mac, замирал, когда Mac спал","Дешёвая проверка базы пилота только на чтение","Есть новое — Claude решает: ответить, промолчать, спросить Ярослава или передать чату","Обновляет отметку: старше 15 минут — Анастасия отвечает «вернусь позже», старше 30 — пилот пишет Ярославу"],path:"workflows/dm-watch/",rel:["tgloop","ana"]},
  "colleagues":{t:"Чат коллег",k:"Канал",st:"ok",sys:"sob",what:"Лоты с адресом уходят постами в группу коллег «Herzen•Разведка ОРМ».",proc:["Не больше 10 постов в сутки, только в рабочее время","Пост открывает строка «Реноме»","Кнопки голосования; голоса меняют карточку","Опознанный коллегой лот заменяется строкой «✅ В базе: объект N»"],rel:["cycle","queue"]},
  "marketsig":{t:"Сигналы с рынка",k:"Рынок",st:"ok",sys:"sob",what:"Раз в день из CRM приходит снимок объявлений ЦИАН; очередь показывает отобранные под наши задачи и сверенные с CRM.",res:["Выгрузка в Excel"],open:["Плашке ЦИАН «Собственник» верим; перед массовой заливкой по пометке из снимка сверяем выборку с выдачей ЦИАН (правило 20, И-23)"],rel:["queue","herzencrm"]},
- "research":{t:"Мост исследований",k:"Мост",st:"ok",sys:"oc",what:"Инженер на ai-srv работает без браузера; вопросы он кладёт файлом, основной сервер возвращает отчёт.",proc:["Раз в 10 минут, один запрос за проход","claude-web — Claude Code ищет сам","chatgpt-deep — Deep Research в окне ChatGPT","librarian — хранитель раскладывает отчёты в базу знаний (с 02.12)","ask — вопрос в систему по базе знаний (с 02.12)","Перед запуском модели спрашивает счётчик запаса лимитов и передаёт ему окна лимитов Claude"],res:["Дневных пределов нет с 02.12","Поиск цен на билеты на паузе с 02.12: такие запросы отклоняются сразу"],path:"workflows/research-bridge/",rel:["browser","sandbox"]},
+ "research":{t:"Мост исследований",k:"Мост",st:"ok",sys:"oc",what:"Инженер на ai-srv работает без браузера; вопросы он кладёт файлом, основной сервер возвращает отчёт.",proc:["Раз в 10 минут, один запрос за проход","claude-web — Claude Code ищет сам","chatgpt-deep — Deep Research в окне ChatGPT","librarian — хранитель раскладывает отчёты в базу знаний (с 02.12); каждый отчёт уходит туда сам, kb: no — не класть","Хранитель осматривает базу каждый день после 06:00 и после каждого приёма, устаревшее перепроверяет","Справочник для людей — страница базы знаний","ask — вопрос в систему по базе знаний (с 02.12)","Перед запуском модели спрашивает счётчик запаса лимитов и передаёт ему окна лимитов Claude"],res:["Дневных пределов нет с 02.12","Поиск цен на билеты на паузе с 02.12: такие запросы отклоняются сразу"],path:"workflows/research-bridge/",rel:["browser","sandbox"]},
  "limits":{t:"Счётчик запаса лимитов",k:"Наблюдение",st:"ok",sys:"env",what:"Раз в 5 минут пишет остаток подписок Codex и Claude и отвечает модулям, можно ли звать модель (пороги 10% и 5%). Сам ничего не останавливает.",open:["Пилот, шлюз и дежурство счётчик пока не спрашивают; мост исследований спрашивает с 02.12"],proc:["С 02.12 остаток Claude приходит из прогонов моста (limits.py report claude)"],res:["На пульте блок «Запас лимитов» с 25.11","Правило запаса — раздел «Запас лимитов моделей» в AGENTS.md (И-27)"],rel:["monitor"]},
- "hermes":{t:"Пилот Hermes Agent",k:"Пилот",st:"part",sys:"oc",what:"Проверяем Hermes Agent (Nous Research, MIT) вместо OpenClaw, начиная с инженера песочницы. Решение Ярослава 02.12.",proc:["Шлюз Hermes живёт в отдельной учётке hermes-gw: без sudo, без пароля, поднимается без входа","Команды инженера выполняются под его учёткой engineer: токены бота и вход в ChatGPT ему недоступны","Запреты на сеть по AGENTS.md прописаны в настройках Hermes","Тестовая задача — сводка моста исследований"],open:["Бот инженера переключат после установки","Анастасия остаётся на OpenClaw, пока пилот не закончится"],path:"agents/hermes-pilot/PLAN.md",rel:["sandbox","oc-gw","linux"]},
+ "hermes":{t:"Пилот Hermes Agent",k:"Пилот",st:"part",sys:"oc",what:"Проверяем Hermes Agent (Nous Research, MIT) вместо OpenClaw, начиная с инженера песочницы. Решение Ярослава 02.12.",proc:["С 02.12 16:24 бот инженера работает в Hermes Agent 0.23.6","Шлюз живёт в отдельной учётке hermes-gw: токен бота и вход в ChatGPT, без sudo, поднимается без входа","Команды и файлы — под учёткой engineer по SSH на самой машине: ключ без пробросов, по слову Ярослава","Правила инженера вшиты в SOUL.md; запреты на сеть по AGENTS.md — в настройках","Будильник — расписание Hermes с проверкой без модели","Сторож границы при нарушении останавливает Hermes; откат на OpenClaw — switch-back.sh"],open:["Инженер на паузе с 16:20 02.12; тестовую задачу — сводку моста — Ярослав поставит голосом","Анастасия остаётся на OpenClaw, пока пилот не закончится"],path:"agents/hermes-pilot/PLAN.md",rel:["sandbox","oc-gw","linux"]},
  "release":{t:"Release.ps1",k:"Установка",st:"part",sys:"env",what:"Устанавливает релиз веб-очереди на Windows. Остальное с 25.11 выкладывает общий скрипт monitor/deploy.py.",proc:["Проверить контрольную сумму архива","Установить и запустить","Проверить состояние","Остановить при необходимости"],path:"workflows/cian-owner-service/deploy/Release.ps1"}
 };
 const NODEINFO = {
@@ -1383,7 +1384,7 @@ const NODEINFO = {
  anaRoutes:{a1:"ana-tg",a2:"tgloop",a3:"bridge",a4:"oc-ana",a5:"owner-bot",b1:"dmwatch",b2:"dmwatch",b3:"dmwatch",b4:"owner",c1:"oc-bots",c2:"oc-gw",c3:"oc-ana",c4:"ana-weeek",d1:"outbox",d2:"outbox",d3:"outbox",d4:"outbox"},
  sob:{src:"imap",mkt:"marketsig",cyc:"cycle",sig:"marketsig",f:"intake",drop:"intake",crm:"herzencrm",m:"enrich",ph:"enrich",q:"queue",yar:"outbox",sv:"analyst",col:"colleagues"},
  outcomes:{s:"outcomes",a:"outcomes",b:"outcomes",c:"outcomes",d:"outcomes",ra:"outcomes",rb:"outcomes",rc:"outcomes",rd:"outcomes"},
- oc:{tgb:"oc-bots",pb:"bridge",cx:"codex",gw:"oc-gw",a:"oc-ana",s:"sandbox",wa:"oc-ana",g:"sandbox",ws:"research",hg:"hermes"}
+ oc:{tgb:"oc-bots",pb:"bridge",cx:"codex",tge:"hermes",gw:"oc-gw",hg:"hermes",a:"oc-ana",g:"sandbox",s:"sandbox",wa:"oc-ana",ws:"research"}
 };
 const TILEINFO = {"Владелец":"owner","Оператор":"operator","Коллеги":"oc-bots","Внешние собеседники":"ana-tg","Telegram":"ana-tg","Почта":"ana-mail","MAX":"max","Веб-очередь":"queue",
  "HerzenCRM и WEEEK":"ana-crm","Анастасия":"ana","Сигналы от СОБов":"sob","Инженер песочницы":"sandbox","OpenClaw":"oc-gw","Python-сервисы":"pyservices","Планировщик":"scheduler",
@@ -1567,10 +1568,10 @@ const C = [
  ["sob","Демо","Предпросмотр очереди","Сценарии на тестовых карточках без CRM, почты и Telegram.","demo","workflows/cian-owner-preview/",0],
  ["oc","Шлюз","OpenClaw Gateway","С 25.11 основной шлюз — на ai-srv, служба с автозапуском: Анастасия и инженер, их боты, WEEEK. Версия 2026.11.3, только локальные подключения. Шлюз на основном сервере выключен 25.11 и лежит для отката.","ok","agents/aisrv/",0],
  ["oc","Рантайм","@openclaw/codex","Модели по подписке ChatGPT через Codex.","ok","",0],
- ["oc","Агент","Инженер песочницы","С 20.11 работает на ai-srv: шлюз и узел — службы с автозапуском, общая папка проекта, сторож границы с 22.11. Будильник с 02.12 сначала без модели проверяет, есть ли работа, и не будит при паузе или пустом списке.","ok","agents/aisrv/",0],  ["oc","Пилот","Пилот Hermes Agent","С 02.12 проверяем Hermes Agent вместо OpenClaw на инженере: шлюз в отдельной учётке hermes-gw, команды под engineer, токены инженеру недоступны. Анастасия остаётся на OpenClaw.","part","agents/hermes-pilot/",0],
+ ["oc","Агент","Инженер песочницы","С 02.12 работает в Hermes Agent (пилот), с 16:20 02.12 на паузе. С 20.11 на ai-srv: общая папка проекта, сторож границы с 22.11. Будильник с 02.12 сначала без модели проверяет, есть ли работа, и не будит при паузе или пустом списке.","ok","agents/aisrv/",0],  ["oc","Пилот","Пилот Hermes Agent","С 02.12 16:24 бот инженера работает в Hermes Agent 0.23.6 вместо OpenClaw: шлюз в учётке hermes-gw с токеном и входом, команды под engineer по SSH, правила в SOUL.md, будильник — расписание Hermes с проверкой без модели. Откат одной командой. Анастасия остаётся на OpenClaw.","part","agents/hermes-pilot/",0],
  ["oc","Узел","Узел инженера","Здесь выполняются команды инженера песочницы: с 20.11 на ai-srv, своя учётка, общая папка проекта, служба с автозапуском. Сторож границы проверяет права раз в 5 минут. Пульт видит узел через свой ключ с 25.11. Узел на основном сервере выключен 25.11.","ok","agents/aisrv/",0],
  ["oc","Вход","Сторож входа","Жил в задаче шлюза основного сервера и выключен вместе с ним 25.11. Вход агентов ai-srv идёт через повторный вход: ссылка открывается в Chrome основного сервера, ответ уходит шлюзу ai-srv.","pause","agents/agents-account/login-watcher.mjs",0],
- ["oc","Мост","Мост исследований","Инженер кладёт вопрос файлом, основной сервер раз в 10 минут возвращает отчёт: claude-web, Deep Research в ChatGPT. С 02.12 — база знаний с хранителем и вопрос в систему по ней; дневных пределов нет, перед запуском модели мост спрашивает счётчик лимитов. Поиск цен на паузе.","ok","workflows/research-bridge/",1],
+ ["oc","Мост","Мост исследований","Инженер кладёт вопрос файлом, основной сервер раз в 10 минут возвращает отчёт: claude-web, Deep Research в ChatGPT. С 02.12 каждый отчёт сам уходит в базу знаний: хранитель, ежедневный осмотр, вопрос в систему, справочник для людей; дневных пределов нет, перед запуском модели мост спрашивает счётчик лимитов. Поиск цен на паузе.","ok","workflows/research-bridge/",1],
  ["oc","Мост","Мост пилота на ai-srv","Ключ с одной командой: пилот передаёт личку Анастасии на ai-srv. Стоит с 22.11, работает с переезда 25.11.","ok","agents/aisrv/pilot-bridge/",0],  ["oc","Ключ","Ключ пульта на ai-srv","Ключ с одной командой только для чтения: пульт видит шлюз, обоих агентов и узел ai-srv. С 25.11, без тикета по правилу о ключах на наших машинах.","ok","agents/aisrv/monitor-status/",0],
  ["oc","Навык","Расшифровка голосовых","Шлюз ai-srv расшифровывает голосовые сам, локально (faster-whisper), с 23.11.","ok","agents/aisrv/",0],
  ["oc","Сервис","Цены на билеты","Сервис инженера погашен 02.12: остаются страница для друзей с ценами на 26.11 и архив на ai-srv.","pause","workflows/flight-prices/",0],
